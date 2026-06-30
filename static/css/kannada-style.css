@@ -5,60 +5,10 @@
   box-sizing: border-box;
 }
 
-body {
+/* Kannada page styles - extends base.html, so body/header already styled */
+.khome {
   font-family: "Noto Sans Kannada", "Tunga", "Malige", sans-serif;
-  background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 50%, #fef3c7 100%);
-  color: #1e293b;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
   line-height: 1.8;
-}
-
-/* Header - Simple and Clean */
-header {
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-  padding: 18px 32px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: 0.5px;
-  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
-}
-
-nav {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  text-decoration: none;
-  padding: 8px 16px;
-  color: #ffffff;
-  font-weight: 600;
-  font-size: 0.95rem;
-  border-radius: 6px;
-  transition: all 0.3s ease;
-  background: rgba(255, 255, 255, 0.15);
-}
-
-nav a:hover {
-  background: rgba(255, 255, 255, 0.3);
-  color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
 /* Hero Section - Simple and Clear */
@@ -503,8 +453,15 @@ footer i {
   text-align: center;
 }
 
-/* Container for article pages */
-.container {
+/* Container for Kannada pages - scoped to khome */
+.khome.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+/* Article pages container - separate scope */
+.karticle .container {
   max-width: 1200px;
   margin: 40px auto;
   padding: 0 24px;
@@ -513,7 +470,7 @@ footer i {
   gap: 24px;
 }
 
-.container .card {
+.karticle .container .card {
   background-size: cover;
   background-position: center;
   min-height: 280px;
@@ -524,7 +481,7 @@ footer i {
   overflow: hidden;
 }
 
-.container .card::before {
+.karticle .container .card::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -532,20 +489,20 @@ footer i {
   z-index: 1;
 }
 
-.container .card h2,
-.container .card p {
+.karticle .container .card h2,
+.karticle .container .card p {
   position: relative;
   z-index: 2;
   color: #ffffff;
   text-shadow: 0 2px 4px rgba(0,0,0,0.5);
 }
 
-.container .card h2 {
+.karticle .container .card h2 {
   font-size: 1.5rem;
   margin-bottom: 8px;
 }
 
-.container .card p {
+.karticle .container .card p {
   font-size: 1rem;
   opacity: 0.95;
 }

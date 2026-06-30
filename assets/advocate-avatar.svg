@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- PLACEHOLDER: Replace with Advocate Arpitha's profile photo -->
+  <!-- Recommended: Professional headshot, 200x200px, square format -->
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4E9FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFECEC;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#avatarGrad)"/>
+  <circle cx="100" cy="80" r="40" fill="#A259FF" opacity="0.3"/>
+  <path d="M 50 140 Q 50 120 100 120 Q 150 120 150 140 L 150 200 L 50 200 Z" fill="#A259FF" opacity="0.3"/>
+  <text x="100" y="100" font-family="Arial" font-size="12" fill="#6C63FF" text-anchor="middle" opacity="0.5">Advocate Photo</text>
+</svg>
+
